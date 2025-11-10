@@ -26,8 +26,8 @@ const Index = () => {
     <div className="flex min-h-screen flex-col">
       <Header />
       
-      {/* SPECTACULAR Hero Section - Professional Blue */}
-      <section className="relative overflow-hidden min-h-screen flex items-center bg-gradient-to-br from-white via-blue-50/40 to-white">
+      {/* SPECTACULAR Hero Section - Professional Green */}
+      <section className="relative overflow-hidden min-h-screen flex items-center bg-gradient-to-br from-white via-muted/40 to-white">
         {/* Dynamic Background with Mesh Gradient */}
         <div className="absolute inset-0">
           {/* Magnificent Animated Gradient Orbs */}
@@ -37,7 +37,7 @@ const Index = () => {
           <div className="absolute top-1/2 right-1/4 w-[350px] h-[350px] bg-secondary/10 rounded-full mix-blend-multiply filter blur-3xl animate-float" style={{ animationDelay: '3s' }}></div>
           
           {/* Elegant Geometric Pattern */}
-          <div className="absolute inset-0" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(59, 130, 246, 0.08) 1px, transparent 0)', backgroundSize: '50px 50px' }}></div>
+          <div className="absolute inset-0" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(56, 142, 120, 0.08) 1px, transparent 0)', backgroundSize: '50px 50px' }}></div>
           
           {/* Mesmerizing Floating Particles */}
           <div className="absolute top-1/4 left-1/4 w-4 h-4 bg-primary/30 rounded-full animate-ping" style={{ animationDuration: '3s' }}></div>
@@ -66,13 +66,13 @@ const Index = () => {
                   <div className="space-y-2">
                     <h1 className="text-7xl md:text-9xl font-black leading-none tracking-tight">
                       <span className="block text-gray-900 drop-shadow-sm">Inspiring</span>
-                      <span className="block bg-gradient-to-r from-primary via-blue-500 to-secondary bg-clip-text text-transparent animate-shimmer" style={{ backgroundSize: '200% auto' }}>
+                      <span className="block bg-gradient-to-r from-primary via-primary-light to-primary bg-clip-text text-transparent animate-shimmer" style={{ backgroundSize: '200% auto' }}>
                         Excellence
                       </span>
                     </h1>
                     <div className="flex items-center gap-5 mt-4">
-                      <div className="h-2 w-20 bg-gradient-to-r from-primary via-blue-400 to-secondary rounded-full shadow-lg"></div>
-                      <p className="text-3xl md:text-5xl font-black text-gray-800">with <span className="text-primary">Sahabat</span></p>
+                      <div className="h-2 w-20 bg-gradient-to-r from-primary via-primary-light to-primary rounded-full shadow-lg"></div>
+                      <p className="text-3xl md:text-5xl font-black text-gray-800">with <span className="text-primary">Sabahat</span></p>
                     </div>
                   </div>
                 </div>
@@ -90,7 +90,7 @@ const Index = () => {
 
                 {/* CTA Buttons with Enhanced Design */}
                 <div className="flex flex-wrap gap-4 pt-2">
-                  <Button asChild size="lg" className="relative overflow-hidden bg-gradient-to-r from-primary via-blue-600 to-secondary hover:scale-105 text-white font-black shadow-2xl hover:shadow-primary/60 transition-all duration-500 text-xl px-12 py-8 rounded-3xl group border-0">
+                  <Button asChild size="lg" className="relative overflow-hidden bg-gradient-to-r from-primary via-primary-light to-primary-dark hover:scale-105 text-white font-black shadow-2xl hover:shadow-primary/60 transition-all duration-500 text-xl px-12 py-8 rounded-3xl group border-0">
                     <Link to="/articles" className="relative z-10 flex items-center gap-3">
                       <span className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/25 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000"></span>
                       Explore Articles
@@ -143,7 +143,7 @@ const Index = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary/20 to-primary/20 blur-3xl opacity-50 rounded-full"></div>
                 
                 {/* Spectacular Feature Card with Enhanced 3D */}
-                <div className="relative bg-gradient-to-br from-white/90 to-blue-50/50 backdrop-blur-2xl rounded-[2rem] p-10 shadow-[0_25px_50px_-12px_rgba(59,130,246,0.4)] border-2 border-primary/10 hover:shadow-[0_30px_60px_-15px_rgba(59,130,246,0.5)] transition-all duration-500" style={{ transform: 'perspective(1200px) rotateY(-8deg) rotateX(2deg)' }}>
+                <div className="relative bg-gradient-to-br from-white/90 to-muted/50 backdrop-blur-2xl rounded-[2rem] p-10 shadow-[0_25px_50px_-12px_rgba(56,142,120,0.4)] border-2 border-primary/10 hover:shadow-[0_30px_60px_-15px_rgba(56,142,120,0.5)] transition-all duration-500" style={{ transform: 'perspective(1200px) rotateY(-8deg) rotateX(2deg)' }}>
                   {/* Card Header */}
                   <div className="flex items-center justify-between mb-8 pb-6 border-b border-gray-100">
                     <div className="flex items-center gap-4">
@@ -151,7 +151,7 @@ const Index = () => {
                         <span className="text-3xl font-black text-white">S</span>
                       </div>
                       <div>
-                        <p className="text-xl font-bold text-gray-900">Sahabat</p>
+                        <p className="text-xl font-bold text-gray-900">Sabahat</p>
                         <p className="text-sm text-gray-500">Educational Leader</p>
                       </div>
                     </div>
@@ -160,7 +160,7 @@ const Index = () => {
 
                   {/* Floating Achievement Cards */}
                   <div className="space-y-4">
-                    <div className="group relative bg-gradient-to-br from-white to-blue-50/30 p-7 rounded-[1.5rem] border-2 border-primary/10 shadow-xl hover:shadow-2xl hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 hover:scale-105">
+                    <div className="group relative bg-gradient-to-br from-white to-muted/30 p-7 rounded-[1.5rem] border-2 border-primary/10 shadow-xl hover:shadow-2xl hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 hover:scale-105">
                       <div className="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full blur-3xl"></div>
                       <div className="relative flex items-start gap-4">
                         <div className="mt-1 w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center group-hover:scale-110 transition-transform">
@@ -188,7 +188,7 @@ const Index = () => {
                       </div>
                     </div>
 
-                    <div className="group relative bg-gradient-to-br from-primary via-blue-600 to-secondary p-8 rounded-[1.5rem] shadow-[0_20px_40px_-10px_rgba(59,130,246,0.5)] hover:shadow-[0_25px_50px_-12px_rgba(59,130,246,0.6)] transition-all duration-500 hover:-translate-y-2 hover:scale-105 overflow-hidden">
+                    <div className="group relative bg-gradient-to-br from-primary via-primary-light to-primary-dark p-8 rounded-[1.5rem] shadow-[0_20px_40px_-10px_rgba(56,142,120,0.5)] hover:shadow-[0_25px_50px_-12px_rgba(56,142,120,0.6)] transition-all duration-500 hover:-translate-y-2 hover:scale-105 overflow-hidden">
                       <div className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000"></div>
                       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.1),transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                       <div className="relative flex items-center justify-between text-white">
@@ -204,7 +204,7 @@ const Index = () => {
 
                 {/* Magnificent Floating Decorative Elements */}
                 <div className="absolute -top-8 -right-8 w-32 h-32 bg-gradient-to-br from-primary to-secondary rounded-3xl opacity-25 blur-2xl animate-float shadow-lg"></div>
-                <div className="absolute -bottom-8 -left-8 w-40 h-40 bg-gradient-to-br from-secondary via-blue-500 to-primary rounded-full opacity-25 blur-2xl animate-float" style={{ animationDelay: '2s' }}></div>
+                <div className="absolute -bottom-8 -left-8 w-40 h-40 bg-gradient-to-br from-primary via-primary-light to-primary-dark rounded-full opacity-25 blur-2xl animate-float" style={{ animationDelay: '2s' }}></div>
                 <div className="absolute top-1/2 -right-6 w-20 h-20 bg-white/60 backdrop-blur-md rounded-2xl shadow-2xl animate-float border border-primary/20" style={{ animationDelay: '1s' }}></div>
                 <div className="absolute bottom-1/4 -left-6 w-24 h-24 bg-gradient-to-br from-primary/30 to-transparent rounded-full blur-xl animate-float" style={{ animationDelay: '3s' }}></div>
               </div>
@@ -326,17 +326,17 @@ const Index = () => {
       <section className="py-20 md:py-32 bg-gradient-to-br from-primary/5 via-white to-secondary/5">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto text-center space-y-8">
-            <div className="inline-flex items-center gap-3 bg-gradient-to-r from-primary via-blue-600 to-secondary text-white px-8 py-4 rounded-full shadow-xl">
+            <div className="inline-flex items-center gap-3 bg-gradient-to-r from-primary via-primary-light to-primary-dark text-white px-8 py-4 rounded-full shadow-xl">
               <Rocket className="h-6 w-6" />
               <span className="font-black text-lg">Ultimate Success Guide</span>
             </div>
             <h2 className="text-5xl md:text-6xl font-black text-gray-900">
-              Transform Your Life Through <span className="bg-gradient-to-r from-primary via-blue-500 to-secondary bg-clip-text text-transparent">Proven Success Strategies</span>
+              Transform Your Life Through <span className="bg-gradient-to-r from-primary via-primary-light to-primary-dark bg-clip-text text-transparent">Proven Success Strategies</span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
               Discover a comprehensive roadmap to extraordinary success, combining cutting-edge science and proven strategies for mastering skills that create lasting impact.
             </p>
-            <Button asChild size="lg" className="rounded-3xl bg-gradient-to-r from-primary via-blue-600 to-secondary hover:scale-105 shadow-2xl hover:shadow-primary/50 transition-all duration-500 text-xl px-12 py-8 font-black group">
+            <Button asChild size="lg" className="rounded-3xl bg-gradient-to-r from-primary via-primary-light to-primary-dark hover:scale-105 shadow-2xl hover:shadow-primary/50 transition-all duration-500 text-xl px-12 py-8 font-black group">
               <Link to="/success-roadmap" className="flex items-center gap-3">
                 Explore the Complete Roadmap
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />

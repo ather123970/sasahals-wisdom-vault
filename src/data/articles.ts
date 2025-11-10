@@ -35,7 +35,7 @@ As educators, we must continuously evolve our methods to meet the changing needs
     date: "March 15, 2024",
     readTime: "5 min read",
     category: "Education",
-    author: "Sahabat"
+    author: "Sabahat",
   },
   {
     id: "2",
@@ -67,7 +67,7 @@ The role of an educational leader is challenging but incredibly rewarding. By fo
     date: "March 10, 2024",
     readTime: "6 min read",
     category: "Leadership",
-    author: "Sahabat"
+    author: "Sabahat",
   },
   {
     id: "3",
@@ -109,6 +109,6 @@ The students we educate today will be tomorrow's leaders, innovators, and change
     date: "March 5, 2024",
     readTime: "7 min read",
     category: "Student Development",
-    author: "Sahabat"
+    author: "Sabahat",
   }
 ];

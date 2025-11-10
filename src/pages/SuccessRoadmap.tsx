@@ -279,10 +279,10 @@ const SuccessRoadmap = () => {
       <Header />
       
       {/* Stunning Hero Section */}
-      <section className="relative overflow-hidden py-28 md:py-40 bg-gradient-to-br from-primary via-blue-600 to-secondary">
+      <section className="relative overflow-hidden py-28 md:py-40 bg-gradient-to-br from-primary via-primary-light to-primary-dark">
         <div className="absolute inset-0">
           <div className="absolute top-20 left-10 w-96 h-96 bg-white/10 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-20 right-10 w-[500px] h-[500px] bg-cyan-400/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-20 right-10 w-[500px] h-[500px] bg-primary/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
           <div className="absolute top-1/2 left-1/3 w-64 h-64 bg-white/5 rounded-full blur-3xl animate-float" style={{ animationDelay: '3s' }}></div>
           <div className="absolute inset-0" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.1) 1px, transparent 0)', backgroundSize: '50px 50px' }}></div>
         </div>
@@ -296,12 +296,12 @@ const SuccessRoadmap = () => {
             
             <h1 className="text-6xl md:text-8xl font-black text-white leading-none">
               The Ultimate
-              <span className="block bg-gradient-to-r from-cyan-200 to-white bg-clip-text text-transparent mt-2">
+              <span className="block bg-gradient-to-r from-white via-green-100 to-white bg-clip-text text-transparent mt-2">
                 Success Roadmap
               </span>
             </h1>
             
-            <div className="h-2 w-32 bg-gradient-to-r from-cyan-300 to-white rounded-full mx-auto"></div>
+            <div className="h-2 w-32 bg-gradient-to-r from-white to-green-200 rounded-full mx-auto"></div>
             
             <p className="text-2xl md:text-3xl text-white/95 max-w-3xl mx-auto leading-relaxed font-semibold">
               A comprehensive, science-backed guide to achieving extraordinary success through deliberate skill development and proven psychological principles
@@ -329,7 +329,7 @@ const SuccessRoadmap = () => {
       <section className="py-20 md:py-32 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
-            <div className="bg-gradient-to-br from-white to-blue-50/30 rounded-[2rem] p-12 md:p-16 shadow-xl border-2 border-primary/10">
+            <div className="bg-gradient-to-br from-white to-muted/30 rounded-[2rem] p-12 md:p-16 shadow-xl border-2 border-primary/10">
               <div className="flex items-center gap-4 mb-8">
                 <div className="w-2 h-20 bg-gradient-to-b from-primary to-secondary rounded-full"></div>
                 <h2 className="text-5xl md:text-6xl font-black text-gray-900">Begin Your Journey</h2>
@@ -374,7 +374,7 @@ const SuccessRoadmap = () => {
       </section>
 
       {/* Core Principles - Enhanced */}
-      <section className="py-20 md:py-32 bg-gradient-to-br from-blue-50/50 via-white to-cyan-50/30">
+      <section className="py-20 md:py-32 bg-gradient-to-br from-muted/50 via-white to-accent/30">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <div className="inline-flex items-center gap-2 bg-primary/10 px-6 py-3 rounded-full mb-6">
@@ -811,7 +811,7 @@ const SuccessRoadmap = () => {
               </div>
             </div>
 
-            <div className="mt-12 bg-gradient-to-br from-primary via-blue-600 to-secondary p-12 rounded-3xl text-center text-white">
+            <div className="mt-12 bg-gradient-to-br from-primary via-primary-light to-primary-dark p-12 rounded-3xl text-center text-white">
               <h3 className="text-3xl md:text-4xl font-black mb-4">The Success Formula</h3>
               <p className="text-2xl font-bold mb-2">Clarity × Consistency × Time = Mastery</p>
               <p className="text-xl opacity-90 max-w-3xl mx-auto">

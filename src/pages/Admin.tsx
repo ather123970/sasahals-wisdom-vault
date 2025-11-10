@@ -16,7 +16,7 @@ const Admin = () => {
     e.preventDefault();
     
     // Simple authentication check (in production, this would be handled securely on the backend)
-    if (username === "Sahabat" && password === "123sahabat") {
+    if (username === "Sabahat" && password === "123sabahat") {
       sessionStorage.setItem("adminAuthenticated", "true");
       toast({
         title: "Login Successful",

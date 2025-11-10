@@ -96,7 +96,7 @@ const AdminDashboard = () => {
         id: Date.now().toString(),
         ...formData,
         date: now,
-        author: "Sahabat",
+        author: "Sabahat",
       };
       saveArticles([...articles, newArticle]);
       toast({

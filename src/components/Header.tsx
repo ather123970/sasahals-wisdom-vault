@@ -24,7 +24,7 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           <Link to="/" className="flex items-center space-x-2">
-            <span className="text-xl font-bold text-primary">Sahabat</span>
+            <span className="text-2xl font-black bg-gradient-to-r from-primary to-primary-dark bg-clip-text text-transparent">Sabahat</span>
           </Link>
 
           {/* Desktop Navigation */}
